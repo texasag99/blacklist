@@ -2,7 +2,6 @@
 
 #=====================================
 0.0.0.0 www.foxes.com
-0.0.0.0 www.instagram.com
 0.0.0.0 www.girlswithmuscle.com
 0.0.0.0 www.saradas.org
 0.0.0.0 www.shutterstock.com
